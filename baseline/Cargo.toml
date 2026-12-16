@@ -1,0 +1,9 @@
+[package]
+name = "repro-baseline"
+version = "0.1.0"
+edition.workspace = true
+publish.workspace = true
+
+# bevyengine/bevy main on 2026-12-15.
+[dependencies]
+bevy = { git = "https://github.com/bevyengine/bevy", rev = "268ac0f7cb1ed7cd36163256f6db20902d293315", default-features = false }

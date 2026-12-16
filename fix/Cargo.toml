@@ -1,0 +1,10 @@
+[package]
+name = "repro-fix"
+version = "0.1.0"
+edition.workspace = true
+publish.workspace = true
+
+# The baseline commit plus "Check the change ticks of schedules that are
+# running", branch tick-check-running-schedules of Whocares66-Dev/bevy.
+[dependencies]
+bevy = { git = "https://github.com/Whocares66-Dev/bevy", rev = "7c45ab234305c6896c38de1713eaa8e5ae9ae252", default-features = false }
